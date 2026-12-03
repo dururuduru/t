@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+pyvisa
+# macOS에는 제조사 VISA가 없어서 파이썬으로 만든 VISA를 쓴다. Windows에서는 NI-VISA나 R&S VISA를 쓴다.
+pyvisa-py; sys_platform != "win32"
+pyusb; sys_platform != "win32"
